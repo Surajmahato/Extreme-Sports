@@ -1,0 +1,9 @@
+{
+  "name": "extreme-sports-prototype",
+  "version": "1.0.0",
+  "description": "Secure multipage website prototype for the Extreme Sports client (Module 2196 Dynamic Web Development)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "license": "UNLICENSED",
+  "private": true
+}

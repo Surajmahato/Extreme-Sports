@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact us | Extreme Sports</title>
+<meta name="description" content="Contact the Extreme Sports team.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="Extreme Sports home"><img src="images/logo.svg" alt="Extreme Sports" width="300" height="48"></a>
+<button id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav id="site-nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="shop.html">Mountain bike gear</a></li><li><a href="boards.html">Boards</a></li><li><a href="about.html">About</a></li><li><a href="delivery.html">Delivery &amp; returns</a></li><li><a href="contact.html" aria-current="page">Contact</a></li><li><a href="account.html">Account</a></li><li><a class="basket-link" href="basket.html">Basket <span id="basket-count" aria-label="0 items in basket">0</span></a></li></ul></nav>
+</div></header>
+<main id="main">
+
+<section class="block"><div class="wrap"><div class="split"><div><h1>Contact us</h1><p class="lead">Questions about sizing, orders or kit? Send a message and we will reply within two working days.</p>
+<p class="note">We use your details only to reply to this message. See our <a href="privacy.html">privacy notice</a>.</p></div>
+<form id="contact-form" class="panel" novalidate>
+<div class="field"><label for="c-name">Name</label><input id="c-name" name="name" type="text" maxlength="80" autocomplete="name" required><p class="error" data-error-for="name"></p></div>
+<div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" maxlength="254" autocomplete="email" required><p class="error" data-error-for="email"></p></div>
+<div class="field"><label for="c-subject">Subject</label><select id="c-subject" name="subject" required><option value="">Choose&hellip;</option><option value="order">My order</option><option value="product">Product advice</option><option value="returns">Returns</option><option value="other">Something else</option></select><p class="error" data-error-for="subject"></p></div>
+<div class="field"><label for="c-message">Message</label><textarea id="c-message" name="message" maxlength="1000" required></textarea><p class="help" id="char-count">0 / 1000</p><p class="error" data-error-for="message"></p></div>
+<div class="honey" aria-hidden="true"><label for="c-website">Leave this field empty</label><input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+<div class="field"><label><input type="checkbox" name="consent"> I agree to Extreme Sports using these details to reply to me.</label><p class="error" data-error-for="consent"></p></div>
+<button class="btn" type="submit">Send message</button><p id="contact-status" class="status" role="status" aria-live="polite"></p></form></div></div></section>
+</main>
+<footer class="site"><div class="wrap cols">
+<div><img src="images/logo.svg" alt="Extreme Sports" width="200" height="32"><p><small>Premium mountain bike gear, mountainboards and skateboards. Prototype website created for assessment; products and prices are fictional.</small></p></div>
+<div><strong>Shop</strong><ul><li><a href="shop.html">Mountain bike gear</a></li><li><a href="boards.html">Boards</a></li><li><a href="basket.html">Basket</a></li></ul></div>
+<div><strong>Help</strong><ul><li><a href="delivery.html">Delivery &amp; returns</a></li><li><a href="contact.html">Contact us</a></li><li><a href="privacy.html">Privacy &amp; cookies</a></li><li><a href="about.html">About us</a></li></ul></div>
+</div><div class="wrap"><small>&copy; 2026 Extreme Sports (prototype). Illustrations are original artwork created for this project.</small></div></footer>
+<script src="js/products.js"></script><script src="js/main.js"></script><script src="js/contact.js"></script>
+</body>
+</html>

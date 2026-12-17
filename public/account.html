@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Account | Extreme Sports</title>
+<meta name="description" content="Create an account or log in.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="Extreme Sports home"><img src="images/logo.svg" alt="Extreme Sports" width="300" height="48"></a>
+<button id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav id="site-nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="shop.html">Mountain bike gear</a></li><li><a href="boards.html">Boards</a></li><li><a href="about.html">About</a></li><li><a href="delivery.html">Delivery &amp; returns</a></li><li><a href="contact.html">Contact</a></li><li><a href="account.html" aria-current="page">Account</a></li><li><a class="basket-link" href="basket.html">Basket <span id="basket-count" aria-label="0 items in basket">0</span></a></li></ul></nav>
+</div></header>
+<main id="main">
+
+<section class="block"><div class="wrap"><h1>Your account</h1>
+<p id="who" class="lead" role="status" aria-live="polite">Checking sign-in status&hellip;</p><p><button id="logout" class="btn ghost" type="button" hidden>Log out</button></p>
+<p id="account-status" class="status" role="status" aria-live="polite"></p>
+<div class="split">
+<form id="login-form" class="panel" novalidate><h2>Log in</h2>
+<div class="field"><label for="login-email">Email</label><input id="login-email" name="email" type="email" autocomplete="username" required><p class="error" data-error-for="email"></p></div>
+<div class="field"><label for="login-password">Password</label><input id="login-password" name="password" type="password" autocomplete="current-password" required></div>
+<button class="btn" type="submit">Log in</button></form>
+<form id="register-form" class="panel" novalidate><h2>Create account</h2>
+<div class="field"><label for="reg-email">Email</label><input id="reg-email" name="email" type="email" autocomplete="email" required><p class="error" data-error-for="email"></p></div>
+<div class="field"><label for="reg-password">Password</label><input id="reg-password" name="password" type="password" autocomplete="new-password" minlength="15" required aria-describedby="pw-help"><p class="help" id="pw-help">At least 15 characters. A short phrase of random words works well. Passwords are stored as salted scrypt hashes.</p><p class="error" data-error-for="password"></p></div>
+<button class="btn" type="submit">Create account</button></form></div></div></section>
+</main>
+<footer class="site"><div class="wrap cols">
+<div><img src="images/logo.svg" alt="Extreme Sports" width="200" height="32"><p><small>Premium mountain bike gear, mountainboards and skateboards. Prototype website created for assessment; products and prices are fictional.</small></p></div>
+<div><strong>Shop</strong><ul><li><a href="shop.html">Mountain bike gear</a></li><li><a href="boards.html">Boards</a></li><li><a href="basket.html">Basket</a></li></ul></div>
+<div><strong>Help</strong><ul><li><a href="delivery.html">Delivery &amp; returns</a></li><li><a href="contact.html">Contact us</a></li><li><a href="privacy.html">Privacy &amp; cookies</a></li><li><a href="about.html">About us</a></li></ul></div>
+</div><div class="wrap"><small>&copy; 2026 Extreme Sports (prototype). Illustrations are original artwork created for this project.</small></div></footer>
+<script src="js/products.js"></script><script src="js/main.js"></script><script src="js/account.js"></script>
+</body>
+</html>

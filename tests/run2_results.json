@@ -1,0 +1,682 @@
+[
+  {
+    "id": "T01-index",
+    "cat": "Functional",
+    "desc": "Page index.html loads with title, one h1, lang, nav and main landmark",
+    "expected": "HTTP 200; title; exactly 1 h1; lang set; nav; main",
+    "actual": "status 200; title yes; h1 x1; lang en-GB; nav true; main true",
+    "pass": true
+  },
+  {
+    "id": "T01-shop",
+    "cat": "Functional",
+    "desc": "Page shop.html loads with title, one h1, lang, nav and main landmark",
+    "expected": "HTTP 200; title; exactly 1 h1; lang set; nav; main",
+    "actual": "status 200; title yes; h1 x1; lang en-GB; nav true; main true",
+    "pass": true
+  },
+  {
+    "id": "T01-boards",
+    "cat": "Functional",
+    "desc": "Page boards.html loads with title, one h1, lang, nav and main landmark",
+    "expected": "HTTP 200; title; exactly 1 h1; lang set; nav; main",
+    "actual": "status 200; title yes; h1 x1; lang en-GB; nav true; main true",
+    "pass": true
+  },
+  {
+    "id": "T01-product",
+    "cat": "Functional",
+    "desc": "Page product.html?id=full-face-helmet loads with title, one h1, lang, nav and main landmark",
+    "expected": "HTTP 200; title; exactly 1 h1; lang set; nav; main",
+    "actual": "status 200; title yes; h1 x1; lang en-GB; nav true; main true",
+    "pass": true
+  },
+  {
+    "id": "T01-basket",
+    "cat": "Functional",
+    "desc": "Page basket.html loads with title, one h1, lang, nav and main landmark",
+    "expected": "HTTP 200; title; exactly 1 h1; lang set; nav; main",
+    "actual": "status 200; title yes; h1 x1; lang en-GB; nav true; main true",
+    "pass": true
+  },
+  {
+    "id": "T01-account",
+    "cat": "Functional",
+    "desc": "Page account.html loads with title, one h1, lang, nav and main landmark",
+    "expected": "HTTP 200; title; exactly 1 h1; lang set; nav; main",
+    "actual": "status 200; title yes; h1 x1; lang en-GB; nav true; main true",
+    "pass": true
+  },
+  {
+    "id": "T01-contact",
+    "cat": "Functional",
+    "desc": "Page contact.html loads with title, one h1, lang, nav and main landmark",
+    "expected": "HTTP 200; title; exactly 1 h1; lang set; nav; main",
+    "actual": "status 200; title yes; h1 x1; lang en-GB; nav true; main true",
+    "pass": true
+  },
+  {
+    "id": "T01-about",
+    "cat": "Functional",
+    "desc": "Page about.html loads with title, one h1, lang, nav and main landmark",
+    "expected": "HTTP 200; title; exactly 1 h1; lang set; nav; main",
+    "actual": "status 200; title yes; h1 x1; lang en-GB; nav true; main true",
+    "pass": true
+  },
+  {
+    "id": "T01-delivery",
+    "cat": "Functional",
+    "desc": "Page delivery.html loads with title, one h1, lang, nav and main landmark",
+    "expected": "HTTP 200; title; exactly 1 h1; lang set; nav; main",
+    "actual": "status 200; title yes; h1 x1; lang en-GB; nav true; main true",
+    "pass": true
+  },
+  {
+    "id": "T01-privacy",
+    "cat": "Functional",
+    "desc": "Page privacy.html loads with title, one h1, lang, nav and main landmark",
+    "expected": "HTTP 200; title; exactly 1 h1; lang set; nav; main",
+    "actual": "status 200; title yes; h1 x1; lang en-GB; nav true; main true",
+    "pass": true
+  },
+  {
+    "id": "T02-index",
+    "cat": "Images",
+    "desc": "All images on index.html load and have an alt attribute",
+    "expected": "every <img> complete with naturalWidth>0 and alt present",
+    "actual": "9 images; 0 broken; 0 missing alt",
+    "pass": true
+  },
+  {
+    "id": "T02-shop",
+    "cat": "Images",
+    "desc": "All images on shop.html load and have an alt attribute",
+    "expected": "every <img> complete with naturalWidth>0 and alt present",
+    "actual": "10 images; 0 broken; 0 missing alt",
+    "pass": true
+  },
+  {
+    "id": "T02-boards",
+    "cat": "Images",
+    "desc": "All images on boards.html load and have an alt attribute",
+    "expected": "every <img> complete with naturalWidth>0 and alt present",
+    "actual": "7 images; 0 broken; 0 missing alt",
+    "pass": true
+  },
+  {
+    "id": "T02-product",
+    "cat": "Images",
+    "desc": "All images on product.html?id=full-face-helmet load and have an alt attribute",
+    "expected": "every <img> complete with naturalWidth>0 and alt present",
+    "actual": "3 images; 0 broken; 0 missing alt",
+    "pass": true
+  },
+  {
+    "id": "T02-basket",
+    "cat": "Images",
+    "desc": "All images on basket.html load and have an alt attribute",
+    "expected": "every <img> complete with naturalWidth>0 and alt present",
+    "actual": "2 images; 0 broken; 0 missing alt",
+    "pass": true
+  },
+  {
+    "id": "T02-account",
+    "cat": "Images",
+    "desc": "All images on account.html load and have an alt attribute",
+    "expected": "every <img> complete with naturalWidth>0 and alt present",
+    "actual": "2 images; 0 broken; 0 missing alt",
+    "pass": true
+  },
+  {
+    "id": "T02-contact",
+    "cat": "Images",
+    "desc": "All images on contact.html load and have an alt attribute",
+    "expected": "every <img> complete with naturalWidth>0 and alt present",
+    "actual": "2 images; 0 broken; 0 missing alt",
+    "pass": true
+  },
+  {
+    "id": "T02-about",
+    "cat": "Images",
+    "desc": "All images on about.html load and have an alt attribute",
+    "expected": "every <img> complete with naturalWidth>0 and alt present",
+    "actual": "3 images; 0 broken; 0 missing alt",
+    "pass": true
+  },
+  {
+    "id": "T02-delivery",
+    "cat": "Images",
+    "desc": "All images on delivery.html load and have an alt attribute",
+    "expected": "every <img> complete with naturalWidth>0 and alt present",
+    "actual": "2 images; 0 broken; 0 missing alt",
+    "pass": true
+  },
+  {
+    "id": "T02-privacy",
+    "cat": "Images",
+    "desc": "All images on privacy.html load and have an alt attribute",
+    "expected": "every <img> complete with naturalWidth>0 and alt present",
+    "actual": "2 images; 0 broken; 0 missing alt",
+    "pass": true
+  },
+  {
+    "id": "T03",
+    "cat": "Links",
+    "desc": "Every internal link found on all pages returns HTTP 200",
+    "expected": "no broken internal links",
+    "actual": "23 unique hrefs checked; 0 broken",
+    "pass": true
+  },
+  {
+    "id": "T03b",
+    "cat": "Links",
+    "desc": "All 13 product detail pages render name and image",
+    "expected": "13/13 render",
+    "actual": "13/13 render",
+    "pass": true
+  },
+  {
+    "id": "T04-index",
+    "cat": "Functional",
+    "desc": "No console errors or CSP violations on index.html",
+    "expected": "0 errors",
+    "actual": "0 errors",
+    "pass": true
+  },
+  {
+    "id": "T04-shop",
+    "cat": "Functional",
+    "desc": "No console errors or CSP violations on shop.html",
+    "expected": "0 errors",
+    "actual": "0 errors",
+    "pass": true
+  },
+  {
+    "id": "T04-boards",
+    "cat": "Functional",
+    "desc": "No console errors or CSP violations on boards.html",
+    "expected": "0 errors",
+    "actual": "0 errors",
+    "pass": true
+  },
+  {
+    "id": "T04-product",
+    "cat": "Functional",
+    "desc": "No console errors or CSP violations on product.html?id=full-face-helmet",
+    "expected": "0 errors",
+    "actual": "0 errors",
+    "pass": true
+  },
+  {
+    "id": "T04-basket",
+    "cat": "Functional",
+    "desc": "No console errors or CSP violations on basket.html",
+    "expected": "0 errors",
+    "actual": "0 errors",
+    "pass": true
+  },
+  {
+    "id": "T04-account",
+    "cat": "Functional",
+    "desc": "No console errors or CSP violations on account.html",
+    "expected": "0 errors",
+    "actual": "0 errors",
+    "pass": true
+  },
+  {
+    "id": "T04-contact",
+    "cat": "Functional",
+    "desc": "No console errors or CSP violations on contact.html",
+    "expected": "0 errors",
+    "actual": "0 errors",
+    "pass": true
+  },
+  {
+    "id": "T04-about",
+    "cat": "Functional",
+    "desc": "No console errors or CSP violations on about.html",
+    "expected": "0 errors",
+    "actual": "0 errors",
+    "pass": true
+  },
+  {
+    "id": "T04-delivery",
+    "cat": "Functional",
+    "desc": "No console errors or CSP violations on delivery.html",
+    "expected": "0 errors",
+    "actual": "0 errors",
+    "pass": true
+  },
+  {
+    "id": "T04-privacy",
+    "cat": "Functional",
+    "desc": "No console errors or CSP violations on privacy.html",
+    "expected": "0 errors",
+    "actual": "0 errors",
+    "pass": true
+  },
+  {
+    "id": "T05",
+    "cat": "Functional",
+    "desc": "Shop filter, search and price sort work",
+    "expected": "8 items; protection filter 4; search \"helmet\" 1; ascending sort",
+    "actual": "all 8; protection 4; helmet 1; sorted true",
+    "pass": true
+  },
+  {
+    "id": "T06a",
+    "cat": "Functional",
+    "desc": "Basket totals: 2 x gloves 54.99 + 1 x goggles 89.99",
+    "expected": "£199.97, badge 3",
+    "actual": "£199.97; badge 3",
+    "pass": true
+  },
+  {
+    "id": "T06b",
+    "cat": "Security",
+    "desc": "Tampered localStorage (price 0.01, unknown id, qty 999) is ignored; price comes from catalogue",
+    "expected": "£54.99",
+    "actual": "£54.99",
+    "pass": true
+  },
+  {
+    "id": "T06c",
+    "cat": "Functional",
+    "desc": "Removing the last item shows empty message",
+    "expected": "empty message visible",
+    "actual": "true",
+    "pass": true
+  },
+  {
+    "id": "T07a",
+    "cat": "Functional",
+    "desc": "Empty contact form shows validation errors and does not submit",
+    "expected": "5 error messages",
+    "actual": "5 error messages",
+    "pass": true
+  },
+  {
+    "id": "T07b",
+    "cat": "Functional",
+    "desc": "Valid contact form submits and shows confirmation",
+    "expected": "confirmation text",
+    "actual": "Thank you. Your message has been sent an",
+    "pass": true
+  },
+  {
+    "id": "T08a",
+    "cat": "Usability",
+    "desc": "No horizontal scrolling at 375 px width on any page",
+    "expected": "0 pages overflow",
+    "actual": "0 overflow",
+    "pass": true
+  },
+  {
+    "id": "T08b",
+    "cat": "Usability",
+    "desc": "Mobile menu is hidden by default and opens with the Menu button",
+    "expected": "hidden then visible",
+    "actual": "before false; after true",
+    "pass": true
+  },
+  {
+    "id": "S01-Content-Security-Policy",
+    "cat": "Security",
+    "desc": "Response header Content-Security-Policy is present",
+    "expected": "present",
+    "actual": "default-src 'self'; script-src 'self'; style-src '",
+    "pass": true
+  },
+  {
+    "id": "S01-X-Content-Type-Options",
+    "cat": "Security",
+    "desc": "Response header X-Content-Type-Options is present",
+    "expected": "present",
+    "actual": "nosniff",
+    "pass": true
+  },
+  {
+    "id": "S01-X-Frame-Options",
+    "cat": "Security",
+    "desc": "Response header X-Frame-Options is present",
+    "expected": "present",
+    "actual": "DENY",
+    "pass": true
+  },
+  {
+    "id": "S01-Referrer-Policy",
+    "cat": "Security",
+    "desc": "Response header Referrer-Policy is present",
+    "expected": "present",
+    "actual": "strict-origin-when-cross-origin",
+    "pass": true
+  },
+  {
+    "id": "S01-Permissions-Policy",
+    "cat": "Security",
+    "desc": "Response header Permissions-Policy is present",
+    "expected": "present",
+    "actual": "camera=(), microphone=(), geolocation=(), payment=",
+    "pass": true
+  },
+  {
+    "id": "S01b",
+    "cat": "Security",
+    "desc": "Server does not disclose software/version (no Server or X-Powered-By header)",
+    "expected": "absent",
+    "actual": "server=none; x-powered-by=none",
+    "pass": true
+  },
+  {
+    "id": "S02",
+    "cat": "Security",
+    "desc": "Reflected XSS payloads in ?q= and ?id= are not executed or inserted as HTML",
+    "expected": "no dialog, no injected nodes",
+    "actual": "dialog false; injected false",
+    "pass": true
+  },
+  {
+    "id": "S03a",
+    "cat": "Security",
+    "desc": "POST without CSRF token is rejected",
+    "expected": "403",
+    "actual": "403",
+    "pass": true
+  },
+  {
+    "id": "S03b",
+    "cat": "Security",
+    "desc": "POST with wrong CSRF token is rejected",
+    "expected": "403",
+    "actual": "403",
+    "pass": true
+  },
+  {
+    "id": "S03c",
+    "cat": "Security",
+    "desc": "POST from foreign Origin is rejected",
+    "expected": "403",
+    "actual": "403",
+    "pass": true
+  },
+  {
+    "id": "S04",
+    "cat": "Security",
+    "desc": "Oversized request body (20 KB) is rejected with a clean error",
+    "expected": "413",
+    "actual": "413",
+    "pass": true
+  },
+  {
+    "id": "S05a",
+    "cat": "Security",
+    "desc": "Invalid email is rejected by server-side validation",
+    "expected": "422",
+    "actual": "422",
+    "pass": true
+  },
+  {
+    "id": "S05b",
+    "cat": "Security",
+    "desc": "Subject outside the whitelist (SQL-injection style string) is rejected",
+    "expected": "422",
+    "actual": "422",
+    "pass": true
+  },
+  {
+    "id": "S05c",
+    "cat": "Security",
+    "desc": "Non-JSON content type is rejected",
+    "expected": "415",
+    "actual": "415",
+    "pass": true
+  },
+  {
+    "id": "S06a",
+    "cat": "Security",
+    "desc": "Weak password (5 chars) is rejected",
+    "expected": "422",
+    "actual": "422",
+    "pass": true
+  },
+  {
+    "id": "S07a",
+    "cat": "Security",
+    "desc": "Path /../server.js does not expose source or data files",
+    "expected": "403/404 and no source in body",
+    "actual": "404; leaked false",
+    "pass": true
+  },
+  {
+    "id": "S07b",
+    "cat": "Security",
+    "desc": "Path /%2e%2e/server.js does not expose source or data files",
+    "expected": "403/404 and no source in body",
+    "actual": "404; leaked false",
+    "pass": true
+  },
+  {
+    "id": "S07c",
+    "cat": "Security",
+    "desc": "Path /..%2fdata/users.json does not expose source or data files",
+    "expected": "403/404 and no source in body",
+    "actual": "404; leaked false",
+    "pass": true
+  },
+  {
+    "id": "S07d",
+    "cat": "Security",
+    "desc": "Path /data/users.json does not expose source or data files",
+    "expected": "403/404 and no source in body",
+    "actual": "404; leaked false",
+    "pass": true
+  },
+  {
+    "id": "S07e",
+    "cat": "Security",
+    "desc": "Path /.env does not expose source or data files",
+    "expected": "403/404 and no source in body",
+    "actual": "404; leaked false",
+    "pass": true
+  },
+  {
+    "id": "S07f",
+    "cat": "Security",
+    "desc": "Path /js/../../package.json does not expose source or data files",
+    "expected": "403/404 and no source in body",
+    "actual": "404; leaked false",
+    "pass": true
+  },
+  {
+    "id": "S08a",
+    "cat": "Security",
+    "desc": "PUT on a static page is refused",
+    "expected": "405",
+    "actual": "405",
+    "pass": true
+  },
+  {
+    "id": "S08b",
+    "cat": "Security",
+    "desc": "DELETE on a static page is refused",
+    "expected": "405",
+    "actual": "405",
+    "pass": true
+  },
+  {
+    "id": "S09a",
+    "cat": "Security",
+    "desc": "Register with a 15+ character passphrase succeeds",
+    "expected": "201",
+    "actual": "201",
+    "pass": true
+  },
+  {
+    "id": "S09b",
+    "cat": "Security",
+    "desc": "Registering an existing email gives the same response (no account enumeration)",
+    "expected": "201 same message",
+    "actual": "201",
+    "pass": true
+  },
+  {
+    "id": "S10",
+    "cat": "Security",
+    "desc": "Stored password is a salted scrypt hash, not plaintext; one record for duplicate registration",
+    "expected": "no plaintext; scrypt; 32-hex salt; 1 record",
+    "actual": "plaintext present false; alg scrypt; salt 32 hex; records 1",
+    "pass": true
+  },
+  {
+    "id": "S11",
+    "cat": "Security",
+    "desc": "Session cookie is HttpOnly and SameSite=Strict",
+    "expected": "both flags present",
+    "actual": "sid=***; Path=/; HttpOnly; SameSite=Strict; Max-Age=1800",
+    "pass": true
+  },
+  {
+    "id": "S12",
+    "cat": "Security",
+    "desc": "Session is recognised after login and ended by logout",
+    "expected": "loggedIn true then false",
+    "actual": "before logout true; after logout false",
+    "pass": true
+  },
+  {
+    "id": "S13",
+    "cat": "Security",
+    "desc": "SQL-injection string in login returns generic 401 (no error detail)",
+    "expected": "401 \"Invalid email or password.\"",
+    "actual": "401 Invalid email or password.",
+    "pass": true
+  },
+  {
+    "id": "S14",
+    "cat": "Security",
+    "desc": "Brute-force protection: 6th failed login within 15 minutes is rate limited",
+    "expected": "429",
+    "actual": "429",
+    "pass": true
+  },
+  {
+    "id": "S14b",
+    "cat": "Security",
+    "desc": "Account/IP stays locked out even with the correct password during lock-out window",
+    "expected": "429",
+    "actual": "429",
+    "pass": true
+  },
+  {
+    "id": "S15",
+    "cat": "Security",
+    "desc": "Security events (CSRF rejection, failed logins, rate limiting) are logged without passwords",
+    "expected": "log has csrf_rejected, login_failed, rate_limited; no password text",
+    "actual": "csrf true; failed true; rate true; pw leaked false",
+    "pass": true
+  },
+  {
+    "id": "S16",
+    "cat": "Security",
+    "desc": "Contact form is rate limited (max 5 per 10 minutes per IP)",
+    "expected": "statuses end with 429",
+    "actual": "201,201,429,429,429,429,429",
+    "pass": true
+  },
+  {
+    "id": "T09",
+    "cat": "Performance",
+    "desc": "Each page transfers under 500 KB (images + code)",
+    "expected": "all < 512000 bytes",
+    "actual": "max 65.4 KB",
+    "pass": true
+  },
+  {
+    "id": "T10",
+    "cat": "Accessibility",
+    "desc": "First Tab stop on a page is the \"Skip to main content\" link",
+    "expected": "Skip to main content",
+    "actual": "Skip to main content",
+    "pass": true
+  },
+  {
+    "id": "T11-index",
+    "cat": "Accessibility",
+    "desc": "Every form control on index.html has an accessible label",
+    "expected": "0 unlabelled controls",
+    "actual": "0",
+    "pass": true
+  },
+  {
+    "id": "T11-shop",
+    "cat": "Accessibility",
+    "desc": "Every form control on shop.html has an accessible label",
+    "expected": "0 unlabelled controls",
+    "actual": "0",
+    "pass": true
+  },
+  {
+    "id": "T11-boards",
+    "cat": "Accessibility",
+    "desc": "Every form control on boards.html has an accessible label",
+    "expected": "0 unlabelled controls",
+    "actual": "0",
+    "pass": true
+  },
+  {
+    "id": "T11-product",
+    "cat": "Accessibility",
+    "desc": "Every form control on product.html?id=full-face-helmet has an accessible label",
+    "expected": "0 unlabelled controls",
+    "actual": "0",
+    "pass": true
+  },
+  {
+    "id": "T11-basket",
+    "cat": "Accessibility",
+    "desc": "Every form control on basket.html has an accessible label",
+    "expected": "0 unlabelled controls",
+    "actual": "0",
+    "pass": true
+  },
+  {
+    "id": "T11-account",
+    "cat": "Accessibility",
+    "desc": "Every form control on account.html has an accessible label",
+    "expected": "0 unlabelled controls",
+    "actual": "0",
+    "pass": true
+  },
+  {
+    "id": "T11-contact",
+    "cat": "Accessibility",
+    "desc": "Every form control on contact.html has an accessible label",
+    "expected": "0 unlabelled controls",
+    "actual": "0",
+    "pass": true
+  },
+  {
+    "id": "T11-about",
+    "cat": "Accessibility",
+    "desc": "Every form control on about.html has an accessible label",
+    "expected": "0 unlabelled controls",
+    "actual": "0",
+    "pass": true
+  },
+  {
+    "id": "T11-delivery",
+    "cat": "Accessibility",
+    "desc": "Every form control on delivery.html has an accessible label",
+    "expected": "0 unlabelled controls",
+    "actual": "0",
+    "pass": true
+  },
+  {
+    "id": "T11-privacy",
+    "cat": "Accessibility",
+    "desc": "Every form control on privacy.html has an accessible label",
+    "expected": "0 unlabelled controls",
+    "actual": "0",
+    "pass": true
+  }
+]
